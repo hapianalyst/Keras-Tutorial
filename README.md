@@ -243,9 +243,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 👤 Contact
 
 **Your Name**
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/yourprofile)
-- Email: your.email@example.com
-- GitHub: [@yourusername](https://github.com/yourusername)
+- LinkedIn:(www.linkedin.com/in/happiness-ojo)
+- Email: happinessojo97@gmail.com
+- GitHub:(https://github.com/hapianalyst)
 
 ## 🙏 Acknowledgments
 
